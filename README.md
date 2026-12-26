@@ -14,6 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-- 3D Printing & 3D Modeling
+- 3D Printing & [3D Modeling](https://makerworld.com/ko/@sys0403_/)
 - HomeLab
-- Cloud Service
+  - [Gitea](https://git.dotsys.org/tladudtn)
