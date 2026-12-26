@@ -14,4 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-Github -> Gitea
+- 3D Printing & 3D Modeling
+- HomeLab
+- Cloud Service
